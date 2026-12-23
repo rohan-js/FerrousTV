@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FerrousTV</string>
+
+    <!-- Unofficial Disclaimer -->
+    <string name="disclaimer_title">अनौपचारिक क्लाइंट</string>
+    <string name="disclaimer_body">FerrousTV Android TV के लिए एक स्वतंत्र, अनौपचारिक क्लाइंट है और यह WhatsApp LLC या Meta Platforms, Inc. से संबद्ध, समर्थित या प्रायोजित नहीं है।</string>
+
+    <!-- Pairing -->
+    <string name="pairing_title">FerrousTV लिंक करें</string>
+    <string name="pairing_subtitle">इस टीवी को लिंक करने के लिए अपने फ़ोन पर WhatsApp से यह QR कोड स्कैन करें।</string>
+    <string name="pairing_step_1">1. अपने फ़ोन पर WhatsApp खोलें</string>
+    <string name="pairing_step_2">2. सेटिंग्स → लिंक किए गए डिवाइस → डिवाइस लिंक करें पर टैप करें</string>
+    <string name="pairing_step_3">3. अपने फ़ोन का कैमरा इस टीवी स्क्रीन की ओर करें</string>
+    <string name="pairing_or_code">या फ़ोन नंबर से लिंक करें</string>
+    <string name="pairing_phone_hint">देश कोड और फ़ोन नंबर</string>
+    <string name="pairing_generate_code">पेयरिंग कोड प्राप्त करें</string>
+    <string name="pairing_refresh_qr">QR रिफ़्रेश करें</string>
+    <string name="pairing_connecting">सर्वर से कनेक्ट हो रहा है…</string>
+    <string name="pairing_waiting">स्कैन की प्रतीक्षा है…</string>
+
+    <!-- Navigation Rail -->
+    <string name="nav_chats">चैट्स</string>
+    <string name="nav_calls">कॉल्स</string>
+    <string name="nav_accounts">खाते</string>
+    <string name="nav_search">खोजें</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Filter Chips -->
+    <string name="chip_all">सभी</string>
+    <string name="chip_unread">अपठित</string>
+    <string name="chip_groups">समूह</string>
+    <string name="chip_favorites">पसंदीदा</string>
+
+    <!-- Chat List & Thread -->
+    <string name="chats_empty">अभी कोई बातचीत नहीं है</string>
+    <string name="thread_select_prompt">संदेश देखने के लिए एक चैट चुनें</string>
+    <string name="thread_loading">संदेश लोड हो रहे हैं…</string>
+    <string name="status_online">ऑनलाइन</string>
+    <string name="status_connecting">कनेक्ट हो रहा है…</string>
+    <string name="status_offline">ऑफ़लाइन</string>
+    <string name="status_reconnecting">फिर से कनेक्ट हो रहा है…</string>
+
+    <!-- Composer & Quick Replies -->
+    <string name="composer_hint">संदेश लिखें…</string>
+    <string name="composer_send">भेजें</string>
+    <string name="composer_voice">वॉइस इनपुट</string>
+    <string name="composer_voice_unavailable">इस टीवी पर वॉइस इनपुट उपलब्ध नहीं है</string>
+    <string name="quick_reply_ok">ठीक है</string>
+    <string name="quick_reply_yes">हाँ</string>
+    <string name="quick_reply_no">नहीं</string>
+    <string name="quick_reply_on_my_way">मैं रास्ते में हूँ!</string>
+    <string name="quick_reply_call_you_later">मैं बाद में कॉल करूँगा</string>
+    <string name="quick_reply_thanks">धन्यवाद!</string>
+
+    <!-- Media Viewer -->
+    <string name="media_viewer_title">मीडिया</string>
+    <string name="media_play">चलाएँ</string>
+    <string name="media_pause">रोकें</string>
+    <string name="media_close">बंद करें</string>
+    <string name="media_download_failed">मीडिया लोड नहीं हो सका</string>
+
+    <!-- Calls -->
+    <string name="call_incoming_audio">आने वाली वॉइस कॉल</string>
+    <string name="call_incoming_video">आने वाली वीडियो कॉल</string>
+    <string name="call_outgoing">कॉल हो रही है…</string>
+    <string name="call_connected">कनेक्टेड</string>
+    <string name="call_ended">कॉल समाप्त</string>
+    <string name="call_answer">उत्तर दें</string>
+    <string name="call_decline">अस्वीकार करें</string>
+    <string name="call_hangup">कॉल काटें</string>
+    <string name="call_mute">म्यूट</string>
+    <string name="call_unmute">अनम्यूट</string>
+    <string name="call_camera_on">कैमरा चालू</string>
+    <string name="call_camera_off">कैमरा बंद</string>
+    <string name="call_no_webcam">कोई USB वेबकैम नहीं मिला — केवल ऑडियो</string>
+    <string name="call_pip_label">कॉल पर लौटें</string>
+
+    <!-- PIN Lock -->
+    <string name="pin_enter_title">पिन दर्ज करें</string>
+    <string name="pin_set_title">4-अंकीय पिन सेट करें</string>
+    <string name="pin_confirm_title">पिन की पुष्टि करें</string>
+    <string name="pin_incorrect">गलत पिन। कृपया पुनः प्रयास करें।</string>
+    <string name="pin_locked_out">बहुत अधिक प्रयास। थोड़ी देर प्रतीक्षा करें।</string>
+    <string name="pin_clear">साफ़ करें</string>
+    <string name="pin_unlock">अनलॉक करें</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_theme">दिखावट</string>
+    <string name="settings_theme_dark">OLED डार्क</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_hi">हिन्दी (Hindi)</string>
+    <string name="settings_lang_es">Español (Spanish)</string>
+    <string name="settings_lang_ar">العربية (Arabic)</string>
+    <string name="settings_background_sync">बैकग्राउंड सिंक</string>
+    <string name="settings_background_sync_desc">FerrousTV के बैकग्राउंड में होने पर भी संदेश अलर्ट प्राप्त करते रहें</string>
+    <string name="settings_pin_lock">प्रोफ़ाइल पिन लॉक</string>
+    <string name="settings_pin_enabled">सक्रिय</string>
+    <string name="settings_pin_disabled">निष्क्रिय</string>
+    <string name="settings_unlink">डिवाइस अनलिंक करें</string>
+    <string name="settings_unlink_confirm">क्या आप इस खाते को हटाकर टीवी से स्थानीय डेटा साफ़ करना चाहते हैं?</string>
+    <string name="settings_add_account">खाता जोड़ें</string>
+    <string name="settings_about">FerrousTV के बारे में</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">ठीक है</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_confirm">पुष्टि करें</string>
+    <string name="action_retry">पुनः प्रयास करें</string>
+    <string name="action_back">वापस</string>
+
+    <!-- Notification Channels -->
+    <string name="notif_channel_messages">संदेश</string>
+    <string name="notif_channel_messages_desc">आने वाले संदेशों की सूचनाएँ</string>
+    <string name="notif_channel_calls">कॉल्स</string>
+    <string name="notif_channel_calls_desc">आने वाली और चल रही वॉइस/वीडियो कॉल्स</string>
+    <string name="notif_channel_sync">बैकग्राउंड सिंक</string>
+    <string name="notif_channel_sync_desc">FerrousTV को बैकग्राउंड में कनेक्ट रखता है</string>
+    <string name="notif_sync_title">FerrousTV कनेक्टेड है</string>
+    <string name="notif_sync_text">नए संदेशों की प्रतीक्षा कर रहा है</string>
+</resources>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Chat bubble (top-left) -->
+    <path
+        android:pathData="M16,18 L34,18 Q38,18 38,22 L38,32 Q38,36 34,36 L24,36 L18,41 L18,36 L16,36 Q12,36 12,32 L12,22 Q12,18 16,18 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Star (top-center) -->
+    <path
+        android:pathData="M80,14 L83,21 L90.5,21.5 L84.8,26.3 L86.6,33.5 L80,29.5 L73.4,33.5 L75.2,26.3 L69.5,21.5 L77,21 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Phone handset (top-right) -->
+    <path
+        android:pathData="M126,18 C124,18 122,20 122,22 C122,29 131,38 138,38 C140,38 142,36 142,34 L137,31 L135,33 C131,31 129,29 127,25 L129,23 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Camera (mid-upper-left) -->
+    <path
+        android:pathData="M42,58 L46,58 L48,54 L56,54 L58,58 L62,58 Q65,58 65,61 L65,71 Q65,74 62,74 L42,74 Q39,74 39,71 L39,61 Q39,58 42,58 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M52,61.5 A4.5,4.5 0 1,0 52,70.5 A4.5,4.5 0 1,0 52,61.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Heart (mid-upper-right) -->
+    <path
+        android:pathData="M110,72 C104,67 100,63 100,59 C100,55.5 102.8,53 106,53 C108,53 109.5,54 110,55.5 C110.5,54 112,53 114,53 C117.2,53 120,55.5 120,59 C120,63 116,67 110,72 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Music note (center-left edge) -->
+    <path
+        android:pathData="M18,92 L18,78 L27,76 L27,89"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M15,92 A3,2.5 0 1,0 18,89.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24,89 A3,2.5 0 1,0 27,86.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Smile (center) -->
+    <path
+        android:pathData="M80,76 A10,10 0 1,0 80,96 A10,10 0 1,0 80,76 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M75.5,87.5 Q80,92 84.5,87.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M76.5,83 L76.5,83.5 M83.5,83 L83.5,83.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+
+    <!-- Send arrow (center-right edge) -->
+    <path
+        android:pathData="M132,78 L150,86 L132,94 L136,86 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Coffee cup (lower-left) -->
+    <path
+        android:pathData="M24,116 L40,116 L38.5,130 Q38,133 35,133 L29,133 Q26,133 25.5,130 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M40,119 Q45,119 45,123 Q45,127 39.2,127"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M29,112 Q29,109 31,108 M35,112 Q35,109 37,108"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+
+    <!-- Location pin (lower-center) -->
+    <path
+        android:pathData="M80,144 C80,144 70,133 70,125 A10,10 0 1,1 90,125 C90,133 80,144 80,144 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M80,121.5 A3.5,3.5 0 1,0 80,128.5 A3.5,3.5 0 1,0 80,121.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Double check mark (lower-right) -->
+    <path
+        android:pathData="M118,125 L123,130 L132,120 M125,125 L130,130 L139,120"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

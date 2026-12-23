@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom theme attributes for Dark/Light switching -->
+    <attr name="ftvBackgroundColor" format="color" />
+    <attr name="ftvSurfaceColor" format="color" />
+    <attr name="ftvSurfaceFocusedColor" format="color" />
+    <attr name="ftvTextPrimaryColor" format="color" />
+    <attr name="ftvTextSecondaryColor" format="color" />
+    <attr name="ftvDividerColor" format="color" />
+    <attr name="ftvBubbleInColor" format="color" />
+    <attr name="ftvBubbleOutColor" format="color" />
+    <attr name="ftvAccentColor" format="color" />
+
+    <!-- Official WhatsApp Dark Theme (Default) -->
+    <style name="Theme.FerrousTV.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/ftv_bg_panel</item>
+        <item name="android:colorBackground">@color/ftv_bg_panel</item>
+        <item name="colorPrimary">@color/ftv_accent</item>
+        <item name="colorPrimaryDark">@color/ftv_bg_wallpaper</item>
+        <item name="colorAccent">@color/ftv_accent_focus</item>
+        <item name="android:textColorPrimary">@color/ftv_text_primary</item>
+        <item name="android:textColorSecondary">@color/ftv_text_secondary</item>
+
+        <item name="ftvBackgroundColor">@color/ftv_bg_panel</item>
+        <item name="ftvSurfaceColor">@color/ftv_surface</item>
+        <item name="ftvSurfaceFocusedColor">@color/ftv_surface_focused</item>
+        <item name="ftvTextPrimaryColor">@color/ftv_text_primary</item>
+        <item name="ftvTextSecondaryColor">@color/ftv_text_secondary</item>
+        <item name="ftvDividerColor">@color/ftv_divider</item>
+        <item name="ftvBubbleInColor">@color/ftv_bubble_in</item>
+        <item name="ftvBubbleOutColor">@color/ftv_bubble_out</item>
+        <item name="ftvAccentColor">@color/ftv_accent</item>
+    </style>
+
+    <!-- Official WhatsApp Light Theme -->
+    <style name="Theme.FerrousTV.Light" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ftv_light_bg_panel</item>
+        <item name="android:colorBackground">@color/ftv_light_bg_panel</item>
+        <item name="colorPrimary">@color/ftv_light_accent</item>
+        <item name="colorPrimaryDark">@color/ftv_light_bg_rail</item>
+        <item name="colorAccent">@color/ftv_light_accent</item>
+        <item name="android:textColorPrimary">@color/ftv_light_text_primary</item>
+        <item name="android:textColorSecondary">@color/ftv_light_text_secondary</item>
+
+        <item name="ftvBackgroundColor">@color/ftv_light_bg_panel</item>
+        <item name="ftvSurfaceColor">@color/ftv_light_surface</item>
+        <item name="ftvSurfaceFocusedColor">@color/ftv_light_surface_hover</item>
+        <item name="ftvTextPrimaryColor">@color/ftv_light_text_primary</item>
+        <item name="ftvTextSecondaryColor">@color/ftv_light_text_secondary</item>
+        <item name="ftvDividerColor">@color/ftv_light_divider</item>
+        <item name="ftvBubbleInColor">@color/ftv_light_bubble_in</item>
+        <item name="ftvBubbleOutColor">@color/ftv_light_bubble_out</item>
+        <item name="ftvAccentColor">@color/ftv_light_accent</item>
+    </style>
+</resources>

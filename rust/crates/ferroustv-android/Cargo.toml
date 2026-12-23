@@ -1,0 +1,20 @@
+[package]
+name = "ferroustv-android"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+name = "ferroustv_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+ferroustv-core = { path = "../ferroustv-core" }
+jni.workspace = true
+android_logger.workspace = true
+log.workspace = true
+zeroize.workspace = true
+
+[target.'cfg(all(target_os = "android", target_arch = "arm"))'.dependencies]
+libc = "0.2"

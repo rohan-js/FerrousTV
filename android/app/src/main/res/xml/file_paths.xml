@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Downloaded media (cache and persisted) -->
+    <cache-path
+        name="media_cache"
+        path="media/" />
+    <files-path
+        name="media_files"
+        path="media/" />
+</paths>

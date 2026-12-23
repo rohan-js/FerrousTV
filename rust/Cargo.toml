@@ -1,0 +1,39 @@
+[workspace]
+members = ["crates/ferroustv-core", "crates/ferroustv-android"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.98"
+version = "0.1.0"
+license = "MIT"
+
+[workspace.dependencies]
+whatsapp-rust = { git = "https://github.com/oxidezap/whatsapp-rust", rev = "8d17998a49e08ffbc3d7ff24ba0df88819928572", default-features = false, features = ["sqlite-storage", "tokio-transport", "tokio-runtime", "ureq-client", "tokio-native", "voip", "ring"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "macros", "fs", "net", "io-util"] }
+tokio-websockets = { version = "0.13.3", default-features = false, features = ["client"] }
+http = "1"
+rusqlite = { version = "0.43", features = ["bundled-sqlcipher-vendored-openssl", "functions"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+postcard = { version = "1", features = ["alloc"] }
+anyhow = "1"
+log = "0.4"
+ring = "0.17"
+zeroize = "1"
+hex = "0.4"
+jni = "0.21"
+android_logger = "0.15"
+tempfile = "3"
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+# Unwind (not abort) so the JNI catch_unwind guards and spawn_blocking JoinError
+# handling can contain a panic instead of killing the whole TV process.
+panic = "unwind"
+strip = "symbols"
+
+[profile.release.package.ring]
+opt-level = 3

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Official WhatsApp Dark Palette (Google Stitch x zapfast) -->
+    <color name="ftv_bg_wallpaper">#0B141A</color>
+    <color name="ftv_dark_bg">#0B141A</color>
+    <color name="ftv_bg">#0B141A</color>
+    <color name="ftv_bg_panel">#111B21</color>
+    <color name="ftv_bg_rail">#0D151A</color>
+    <color name="ftv_surface">#202C33</color>
+    <color name="ftv_surface_hover">#2A3942</color>
+    <color name="ftv_surface_focused">#2A3942</color>
+    <color name="ftv_surface_active">#35444D</color>
+    <color name="ftv_surface_banner">#182229</color>
+    <color name="ftv_bubble_in">#202C33</color>
+    <color name="ftv_bubble_out">#005C4B</color>
+    <color name="ftv_text_primary">#E9EDEF</color>
+    <color name="ftv_text_secondary">#97A5AE</color>
+    <color name="ftv_accent">#00A884</color>
+    <color name="ftv_accent_focus">#25D366</color>
+    <color name="ftv_accent_soft">#2E00A884</color>
+    <color name="ftv_read_tick">#53BDEB</color>
+    <color name="ftv_danger">#EA4335</color>
+    <color name="ftv_divider">#222D34</color>
+    <color name="ftv_warning">#FFD279</color>
+    <color name="ftv_scrim">#B3111B21</color>
+    <color name="ftv_unread_badge">#00A884</color>
+
+    <!-- Official WhatsApp Light Palette (Google Stitch x zapfast) -->
+    <color name="ftv_light_bg_wallpaper">#EFEAE2</color>
+    <color name="ftv_light_bg_panel">#FFFFFF</color>
+    <color name="ftv_light_bg_rail">#F0F2F5</color>
+    <color name="ftv_light_surface">#FFFFFF</color>
+    <color name="ftv_light_surface_hover">#E6E9EC</color>
+    <color name="ftv_light_surface_active">#D9DDE1</color>
+    <color name="ftv_light_bubble_in">#FFFFFF</color>
+    <color name="ftv_light_bubble_out">#D9FDD3</color>
+    <color name="ftv_light_text_primary">#111B21</color>
+    <color name="ftv_light_text_secondary">#515F67</color>
+    <color name="ftv_light_accent">#008069</color>
+    <color name="ftv_light_read_tick">#027EB5</color>
+    <color name="ftv_light_danger">#EA0038</color>
+    <color name="ftv_light_divider">#D1D7DB</color>
+
+    <!-- Backwards-compatible ferrous_* aliases mapped to official palette -->
+    <color name="ferrous_bg_dark">#111B21</color>
+    <color name="ferrous_surface_dark">#202C33</color>
+    <color name="ferrous_surface_focused_dark">#2A3942</color>
+    <color name="ferrous_text_primary_dark">#E9EDEF</color>
+    <color name="ferrous_text_secondary_dark">#97A5AE</color>
+    <color name="ferrous_divider_dark">#222D34</color>
+    <color name="ferrous_bubble_in_dark">#202C33</color>
+    <color name="ferrous_bubble_out_dark">#005C4B</color>
+    <color name="ferrous_accent">#00A884</color>
+
+    <color name="ferrous_bg_light">#FFFFFF</color>
+    <color name="ferrous_surface_light">#FFFFFF</color>
+    <color name="ferrous_surface_focused_light">#E6E9EC</color>
+    <color name="ferrous_text_primary_light">#111B21</color>
+    <color name="ferrous_text_secondary_light">#515F67</color>
+    <color name="ferrous_divider_light">#D1D7DB</color>
+    <color name="ferrous_bubble_in_light">#FFFFFF</color>
+    <color name="ferrous_bubble_out_light">#D9FDD3</color>
+    <color name="ferrous_accent_light">#008069</color>
+
+    <!-- Semantic Colors -->
+    <color name="ferrous_danger">#EA4335</color>
+    <color name="ferrous_warning">#FFD279</color>
+    <color name="ferrous_unread_badge">#00A884</color>
+    <color name="ferrous_scrim">#B3111B21</color>
+</resources>
