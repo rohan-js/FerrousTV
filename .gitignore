@@ -1,0 +1,44 @@
+# Rust build output
+target/
+
+# Android / Gradle build output
+android/.gradle/
+android/build/
+android/app/build/
+android/app/build/rustJniLibs/
+local.properties
+build/
+*.so
+*.hprof
+*.log
+
+# Native / database artifacts that must never be committed
+*.db
+*.db-wal
+*.db-shm
+
+# Keystores and signing files
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# IDE metadata
+.idea/
+*.iml
+.kotlin/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Downloaded CI artifacts
+dist/
+
+# Reference checkouts (audit only, never committed)
+.refs/
+
+
+# Local-only handoff docs (not pushed)
+PROJECT_CONTEXT.md
+AGENTS.md

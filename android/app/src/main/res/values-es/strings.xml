@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FerrousTV</string>
+
+    <!-- Unofficial Disclaimer -->
+    <string name="disclaimer_title">Cliente no oficial</string>
+    <string name="disclaimer_body">FerrousTV es un cliente independiente y no oficial para Android TV y no está afiliado, respaldado ni patrocinado por WhatsApp LLC ni Meta Platforms, Inc.</string>
+
+    <!-- Pairing -->
+    <string name="pairing_title">Vincular FerrousTV</string>
+    <string name="pairing_subtitle">Escanea este código QR con WhatsApp en tu teléfono para vincular este televisor.</string>
+    <string name="pairing_step_1">1. Abre WhatsApp en tu teléfono</string>
+    <string name="pairing_step_2">2. Toca Ajustes → Dispositivos vinculados → Vincular un dispositivo</string>
+    <string name="pairing_step_3">3. Apunta la cámara de tu teléfono a esta pantalla</string>
+    <string name="pairing_or_code">O vincular con número de teléfono</string>
+    <string name="pairing_phone_hint">Código de país y número de teléfono</string>
+    <string name="pairing_generate_code">Obtener código</string>
+    <string name="pairing_refresh_qr">Actualizar QR</string>
+    <string name="pairing_connecting">Conectando al servidor…</string>
+    <string name="pairing_waiting">Esperando escaneo…</string>
+
+    <!-- Navigation Rail -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Llamadas</string>
+    <string name="nav_accounts">Cuentas</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Filter Chips -->
+    <string name="chip_all">Todos</string>
+    <string name="chip_unread">No leídos</string>
+    <string name="chip_groups">Grupos</string>
+    <string name="chip_favorites">Favoritos</string>
+
+    <!-- Chat List & Thread -->
+    <string name="chats_empty">Aún no hay conversaciones</string>
+    <string name="thread_select_prompt">Selecciona un chat para ver los mensajes</string>
+    <string name="thread_loading">Cargando mensajes…</string>
+    <string name="status_online">En línea</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_offline">Desconectado</string>
+    <string name="status_reconnecting">Reconectando…</string>
+
+    <!-- Composer & Quick Replies -->
+    <string name="composer_hint">Escribe un mensaje…</string>
+    <string name="composer_send">Enviar</string>
+    <string name="composer_voice">Dictado por voz</string>
+    <string name="composer_voice_unavailable">El dictado por voz no está disponible en este TV</string>
+    <string name="quick_reply_ok">OK</string>
+    <string name="quick_reply_yes">Sí</string>
+    <string name="quick_reply_no">No</string>
+    <string name="quick_reply_on_my_way">¡Voy en camino!</string>
+    <string name="quick_reply_call_you_later">Te llamo más tarde</string>
+    <string name="quick_reply_thanks">¡Gracias!</string>
+
+    <!-- Media Viewer -->
+    <string name="media_viewer_title">Multimedia</string>
+    <string name="media_play">Reproducir</string>
+    <string name="media_pause">Pausar</string>
+    <string name="media_close">Cerrar</string>
+    <string name="media_download_failed">No se pudo cargar el archivo</string>
+
+    <!-- Calls -->
+    <string name="call_incoming_audio">Llamada de voz entrante</string>
+    <string name="call_incoming_video">Videollamada entrante</string>
+    <string name="call_outgoing">Llamando…</string>
+    <string name="call_connected">Conectado</string>
+    <string name="call_ended">Llamada finalizada</string>
+    <string name="call_answer">Contestar</string>
+    <string name="call_decline">Rechazar</string>
+    <string name="call_hangup">Colgar</string>
+    <string name="call_mute">Silenciar</string>
+    <string name="call_unmute">Activar audio</string>
+    <string name="call_camera_on">Activar cámara</string>
+    <string name="call_camera_off">Apagar cámara</string>
+    <string name="call_no_webcam">No se detectó cámara USB — solo audio</string>
+    <string name="call_pip_label">Volver a la llamada</string>
+
+    <!-- PIN Lock -->
+    <string name="pin_enter_title">Ingresa el PIN</string>
+    <string name="pin_set_title">Configurar PIN de 4 dígitos</string>
+    <string name="pin_confirm_title">Confirmar PIN</string>
+    <string name="pin_incorrect">PIN incorrecto. Inténtalo de nuevo.</string>
+    <string name="pin_locked_out">Demasiados intentos. Espera un momento.</string>
+    <string name="pin_clear">Borrar</string>
+    <string name="pin_unlock">Desbloquear</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_theme">Apariencia</string>
+    <string name="settings_theme_dark">Oscuro OLED</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_hi">हिन्दी (Hindi)</string>
+    <string name="settings_lang_es">Español (Spanish)</string>
+    <string name="settings_lang_ar">العربية (Arabic)</string>
+    <string name="settings_background_sync">Sincronización en segundo plano</string>
+    <string name="settings_background_sync_desc">Seguir recibiendo alertas de mensajes cuando FerrousTV esté en segundo plano</string>
+    <string name="settings_pin_lock">Bloqueo por PIN de perfil</string>
+    <string name="settings_pin_enabled">Activado</string>
+    <string name="settings_pin_disabled">Desactivado</string>
+    <string name="settings_unlink">Desvincular dispositivo</string>
+    <string name="settings_unlink_confirm">¿Eliminar esta cuenta y borrar los datos locales de este televisor?</string>
+    <string name="settings_add_account">Agregar cuenta</string>
+    <string name="settings_about">Acerca de FerrousTV</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">Aceptar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_back">Atrás</string>
+
+    <!-- Notification Channels -->
+    <string name="notif_channel_messages">Mensajes</string>
+    <string name="notif_channel_messages_desc">Notificaciones de mensajes entrantes</string>
+    <string name="notif_channel_calls">Llamadas</string>
+    <string name="notif_channel_calls_desc">Llamadas de voz y video entrantes y activas</string>
+    <string name="notif_channel_sync">Sincronización en segundo plano</string>
+    <string name="notif_channel_sync_desc">Mantiene FerrousTV conectado en segundo plano</string>
+    <string name="notif_sync_title">FerrousTV está conectado</string>
+    <string name="notif_sync_text">Esperando nuevos mensajes</string>
+</resources>

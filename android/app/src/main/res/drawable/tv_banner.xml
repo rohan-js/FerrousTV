@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark OLED background -->
+    <path
+        android:fillColor="#101214"
+        android:pathData="M0,0H320V180H0Z" />
+
+    <!-- Subtle emerald corner accent -->
+    <path
+        android:fillColor="#0E2E22"
+        android:pathData="M180,0H320V180H100Z" />
+
+    <!-- Bottom emerald accent bar -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M0,174H320V180H0Z" />
+
+    <!-- TV frame / chat bubble emblem (left side) -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M62,48 H114 A14,14 0 0,1 128,62 V104 A14,14 0 0,1 114,118 H80 L62,134 V118 A14,14 0 0,1 48,104 V62 A14,14 0 0,1 62,48 Z" />
+
+    <!-- Inner screen cutout -->
+    <path
+        android:fillColor="#101214"
+        android:pathData="M64,58 H112 A6,6 0 0,1 118,64 V102 A6,6 0 0,1 112,108 H64 A6,6 0 0,1 58,102 V64 A6,6 0 0,1 64,58 Z" />
+
+    <!-- Stylized chat signal bars inside emblem -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M70,74 H106 V80 H70 Z M70,88 H94 V94 H70 Z" />
+
+    <!-- Wordmark stylized geometric letters "FTV" + accent line -->
+    <!-- F -->
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M150,62 H182 V72 H161 V84 H178 V94 H161 V114 H150 Z" />
+    <!-- T -->
+    <path
+        android:fillColor="#F1F3F5"
+        android:pathData="M190,62 H228 V72 H214 V114 H204 V72 H190 Z" />
+    <!-- V -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M234,62 H246 L256,98 L266,62 H278 L262,114 H250 Z" />
+
+    <!-- Subtitle accent bars -->
+    <path
+        android:fillColor="#7D8590"
+        android:pathData="M150,124 H222 V128 H150 Z" />
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M230,124 H276 V128 H230 Z" />
+
+</vector>

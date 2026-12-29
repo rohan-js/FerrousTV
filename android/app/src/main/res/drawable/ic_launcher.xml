@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark rounded squircle background -->
+    <path
+        android:fillColor="#101214"
+        android:pathData="M22,6 H86 A16,16 0 0,1 102,22 V86 A16,16 0 0,1 86,102 H22 A16,16 0 0,1 6,86 V22 A16,16 0 0,1 22,6 Z" />
+
+    <!-- Emerald border accent -->
+    <path
+        android:fillColor="#0E2E22"
+        android:pathData="M24,14 H84 A10,10 0 0,1 94,24 V84 A10,10 0 0,1 84,94 H24 A10,10 0 0,1 14,84 V24 A10,10 0 0,1 24,14 Z" />
+
+    <!-- TV + chat bubble mark -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M30,26 H78 A10,10 0 0,1 88,36 V66 A10,10 0 0,1 78,76 H50 L32,88 V76 A10,10 0 0,1 22,66 V36 A10,10 0 0,1 30,26 Z" />
+
+    <!-- Inner screen -->
+    <path
+        android:fillColor="#101214"
+        android:pathData="M34,34 H74 A4,4 0 0,1 78,38 V64 A4,4 0 0,1 74,68 H34 A4,4 0 0,1 30,64 V38 A4,4 0 0,1 34,34 Z" />
+
+    <!-- Message lines -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M39,45 H69 V50 H39 Z M39,55 H59 V60 H39 Z" />
+
+</vector>
